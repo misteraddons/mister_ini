@@ -1,6 +1,6 @@
 {
-  "last_upstream_sha": "3063d47cb261b0fa8c9a85d93f1274aebd6a7e38",
-  "last_run": "2026-12-03T16:12:43.165636",
+  "last_upstream_sha": "unknown",
+  "last_run": "2026-12-14T16:12:07.091844",
   "managed_product_inis": [
     "Analog Video/RGB/MiSTer.ini",
     "Analog Video/S-Video and Composite/MiSTer.ini",
